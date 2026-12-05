@@ -17,5 +17,4 @@ public class Student extends Person {
         this.finance = finance;
         this.schedule = schedule;
     }
-    
 }
