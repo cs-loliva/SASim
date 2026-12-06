@@ -8,7 +8,7 @@ public class InstitutionalTestingOffice {
         this.random = random;
         this.passRate = passRate;
     }
-    
+
     public ExamResult administerExam(Student student) {
         return new ExamResult(random.bernoulli(passRate));
     }
