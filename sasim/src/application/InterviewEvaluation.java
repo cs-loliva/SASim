@@ -1,5 +1,6 @@
 package application;
 
+/** CAAO's interview criteria, each a Rating. Owned by an Application (zero or one). */
 public class InterviewEvaluation {
     private final Rating academicReadiness;
     private final Rating communication;
@@ -18,27 +19,10 @@ public class InterviewEvaluation {
         this.notes = notes;
     }
 
-    public Rating getAcademicReadiness() {
-        return academicReadiness;
-    }
-
-    public Rating getCommunication() {
-        return communication;
-    }
-
-    public Rating getSoftSkills() {
-        return softSkills;
-    }
-
-    public Rating getCommitment() {
-        return commitment;
-    }
-
-    public Rating getFinancialNeed() {
-        return financialNeed;
-    }
-
-    public String getNotes() {
-        return notes;
-    }
+    public Rating getAcademicReadiness() { return academicReadiness; }
+    public Rating getCommunication() { return communication; }
+    public Rating getSoftSkills() { return softSkills; }
+    public Rating getCommitment() { return commitment; }
+    public Rating getFinancialNeed() { return financialNeed; }
+    public String getNotes() { return notes; }
 }

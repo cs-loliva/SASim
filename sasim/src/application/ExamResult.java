@@ -1,5 +1,6 @@
 package application;
 
+/** Did the incoming student pass the ITO scholarship exam? Pass/fail only: no cutoff was shared. */
 public class ExamResult {
     private final boolean qualified;
 
@@ -7,7 +8,5 @@ public class ExamResult {
         this.qualified = qualified;
     }
 
-    public boolean isQualified() {
-        return qualified;
-    }
+    public boolean isQualified() { return qualified; }
 }

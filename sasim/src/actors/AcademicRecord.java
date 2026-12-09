@@ -1,33 +1,28 @@
 package actors;
 
-//import here simconfig later from core
+import simulation.SimulationConfig;
 
+/** A student's grades. One per Student. Owns CAAO's academic-standing rule. */
 public class AcademicRecord {
-    private double qpi;
-    private boolean hasFailing;
-    private boolean hasAF;
-    private boolean nasINC;
-    
-    public AcademicRecord(double qpi, boolean hasFailing, boolean hasAF, boolean nasINC) {
+    private final double qpi;
+    private final boolean hasFailing;
+    private final boolean hasAF;
+    private final boolean hasINC;
+
+    public AcademicRecord(double qpi, boolean hasFailing, boolean hasAF, boolean hasINC) {
         this.qpi = qpi;
         this.hasFailing = hasFailing;
         this.hasAF = hasAF;
-        this.nasINC = nasINC;
+        this.hasINC = hasINC;
     }
 
+    /** CAAO's rule: QPI at least 2.5 AND no failing grade, AF or INC. */
     public boolean meetsStanding() {
-        return true;
+        return qpi >= SimulationConfig.MIN_QPI && !hasFailing && !hasAF && !hasINC;
     }
-    public double getQPI() {
-        return qpi;
-    }
-    public boolean hasFailing() {
-        return hasFailing;
-    }
-    public boolean hasAF() {
-        return hasAF;
-    }
-    public boolean hasINC() {
-        return nasINC;
-    }
+
+    public double getQpi() { return qpi; }
+    public boolean hasFailing() { return hasFailing; }
+    public boolean hasAF() { return hasAF; }
+    public boolean hasINC() { return hasINC; }
 }

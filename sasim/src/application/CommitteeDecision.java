@@ -1,5 +1,8 @@
 package application;
 
+import java.time.LocalDate;
+
+/** The committee's outcome: date, result, remarks. */
 public class CommitteeDecision {
     private final LocalDate date;
     private final ApplicationStatus outcome;
@@ -11,13 +14,7 @@ public class CommitteeDecision {
         this.remarks = remarks;
     }
 
-    public LocalDate getDate() {
-        return date;
-    }
-    public ApplicationStatus getOutcome() {
-        return outcome;
-    }
-    public String getRemarks() {
-        return remarks;
-    }
+    public LocalDate getDate() { return date; }
+    public ApplicationStatus getOutcome() { return outcome; }
+    public String getRemarks() { return remarks; }
 }

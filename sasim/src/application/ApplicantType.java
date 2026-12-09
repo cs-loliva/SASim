@@ -1,5 +1,7 @@
 package application;
 
-public class ApplicantType {
-    
+/** Tells the applicant factory which kind of Application to create. */
+public enum ApplicantType {
+    INCOMING,
+    CONTINUING
 }
