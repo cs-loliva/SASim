@@ -25,7 +25,7 @@ Requires JDK 17 or newer
 | `simulation` | `SimulationEngine`, `SimulationClock`, `AcademicCalendar`, `EventQueue`, `SimEvent`, `SimulationConfig`, `RandomSource`, Observer (`SimulationListener`, `MetricsCollector`, `EventLogger`), `Main`, `SanityChecks` |
 | `simulation.events` | `ApplicationsOpenEvent`, `DeadlineEvent`, `CommitteeSessionEvent`, `ResultsReleaseEvent`, `DutyDayEvent`, `MonthEndEvent`, `SemesterEndEvent` |
 
-## Where each OOP idea lives
+## OOP CONCEPTS
 - **Abstraction / inheritance:** `Person`, `Personnel`, `Application`, `Office`, `SimEvent`
 - **Polymorphism:** `Application.isEligible()`, `SimEvent.execute()`, `ScholarState`, every strategy interface
 - **Encapsulation:** private state; rules sit next to their data (`AcademicRecord.meetsStanding()`, `ApplicationStatus.canMoveTo()`)
