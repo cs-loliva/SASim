@@ -1,5 +1,8 @@
 package application;
 
+import actors.Student;
+
+/** An incoming frosh. Eligible only if they passed the ITO scholarship exam. */
 public class IncomingApplication extends Application {
     private final ExamResult examResult;
 
@@ -8,12 +11,10 @@ public class IncomingApplication extends Application {
         this.examResult = examResult;
     }
 
-    @Override 
+    @Override
     public boolean isEligible() {
         return examResult.isQualified();
     }
 
-    public ExamResult getExamResult() {
-        return examResult;
-    }
+    public ExamResult getExamResult() { return examResult; }
 }
